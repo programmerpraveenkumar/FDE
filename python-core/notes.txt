@@ -12,3 +12,14 @@ generator
 python venv
 unit 
 
+Message Request on http Raw Post:
+{
+"message":"",
+"user_id":"adsf",
+"chat_history:"",
+}
+
+class MessageRequest(BaseModel):
+    message:str
+    user_id:int
+    chat_history:list[str]
