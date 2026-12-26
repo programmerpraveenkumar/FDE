@@ -1,0 +1,14 @@
+vairiable declaration -- ok 
+pydantic->
+exception managemet,throw the error,custom error
+oops->inheritance,abstraction
+list,set,tuple,dictionary,orderDict
+comprehensions
+counter()
+multithreading,multiprocessing,async/await
+Mysql database connection
+decorator
+generator
+python venv
+unit 
+
